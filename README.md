@@ -54,7 +54,12 @@ Python 3.12 (Docker) • aiogram 3 • OpenAI API (gpt-4o-mini) • SQLite3 • 
 
 ## 👤 Автор
 
-**Павел Эрдниев** — Python-разработчик, 15 лет опыта в экономике и госаудите. Понимаю бизнес-задачи с полуслова: от воронок продаж до автоматизации и парсеров.
+**Павел Эрдниев** — Python-разработчик (Junior), 15 лет опыта в экономике и госаудите (КСП, 44-ФЗ).  
+Понимаю бизнес-задачу с полуслова: от воронок продаж до автоматизации и парсеров.
 
-- GitHub: [erdpav-cmd](https://github.com/erdpav-cmd)
-- Telegram: @Erdpav
+🔗 **Другие проекты в портфолио:**
+- [ai-triage-service](https://github.com/erdpav-cmd/ai-triage-service) — ИИ-сервис обработки обращений с классификацией и fallback-логикой (FastAPI + LLM + Docker).
+- [pdf-checkmaker](https://github.com/erdpav-cmd/pdf-checkmaker) — генератор PDF из CSV/JSON с валидацией.
+
+📩 Telegram: [@Erdpav](https://t.me/Erdpav)  
+💼 Kwork: Eliseed08
