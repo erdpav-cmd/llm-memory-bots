@@ -1,0 +1,16 @@
+services:
+  dory-bot:
+    build: .
+    container_name: dory-bot
+    restart: unless-stopped
+    env_file: .env
+    command: python dory_bot.py
+
+  nemo-bot:
+    build: .
+    container_name: nemo-bot
+    restart: unless-stopped
+    env_file: .env
+    command: python nemo_bot.py
+    volumes:
+      - ./data:/app/data
