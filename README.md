@@ -49,10 +49,15 @@
 
 ## 🧪 Живые тесты (скриншоты)
 
-- `docs/screenshots/01_dori_amnesia.png` — Dori не помнит имя пользователя.
-- `docs/screenshots/02_nemo_memory.png` — Nemo помнит имя и контекст диалога.
-- `docs/screenshots/03_nemo_restart.png` — память Nemo переживает перезапуск контейнера.
-- `docs/screenshots/04_nemo_reset.png` — /reset принудительно очищает память.
+<p align="center">
+  <img src="docs/screenshots/01_dori_amnesia.png" width="300" alt="Dori не помнит имя" />
+  <img src="docs/screenshots/02_nemo_memory.png" width="300" alt="Nemo помнит контекст" />
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/03_nemo_restart.png" width="300" alt="Память после перезапуска" />
+  <img src="docs/screenshots/04_nemo_reset.png" width="300" alt="Команда /reset" />
+</p>
 
 ## 🛠 Стек
 
