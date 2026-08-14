@@ -1,5 +1,11 @@
 # 🐠 LLM Memory Bots — Telegram-боты с краткосрочной и долгосрочной памятью
 
+![Python](https://img.shields.io/badge/Python-3.12-blue)
+![aiogram](https://img.shields.io/badge/aiogram-3.x-blue)
+![SQLite](https://img.shields.io/badge/SQLite-3-blue)
+![Docker](https://img.shields.io/badge/Docker-Compose-blue)
+![OpenAI](https://img.shields.io/badge/OpenAI-gpt--4o--mini-green)
+
 Демо-проект о том, как разные типы памяти LLM меняют пользовательский опыт в чат-ботах. Два бота на одной модели (gpt-4o-mini), но с разной архитектурой памяти:
 
 - **Dori** — без памяти: каждый запрос обрабатывается с чистого листа.
@@ -51,6 +57,15 @@
 ## 🛠 Стек
 
 Python 3.12 (Docker) • aiogram 3 • OpenAI API (gpt-4o-mini) • SQLite3 • Docker Compose
+
+## 💡 Как это применить в вашем проекте
+
+Подобную архитектуру я использую в коммерческих проектах:
+- **Воронки продаж:** бот помнит интересы клиента и дожимает его через дни/недели.
+- **Служба поддержки:** история тикетов не теряется между сменами операторов.
+- **Личные ассистенты:** помнят предпочтения пользователя (язык, стиль, частые запросы).
+
+📩 Нужен подобный бот под ваш бизнес? Пишите в Telegram [@Erdpav](https://t.me/Erdpav) — обсудим задачу и сроки.
 
 ## 👤 Автор
 
